@@ -1,8 +1,3 @@
-Introduction to Phitest
-================
-Wei Vivian Li, Rutgers Department of Biostatistics and Epidemiology
-2021-07-27
-
 `Phitest` currently supports two types of input: a UMI count matrix with
 cluster labels, or a Seurat object with cluster information.
 
