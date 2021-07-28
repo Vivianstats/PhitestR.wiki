@@ -88,7 +88,6 @@ ggplot(par, aes(x = dhat, y = dhat.c)) +
   ylab("Estimated frequency of zero count (common dispersion)")
 ```
 
-<figure>
-<img src="https://github.com/Vivianstats/Phitest/raw/main/vignettes/Fig1.png" style="width:100.0%" alt="Estimated parameters of Phitest by clusters." /><figcaption aria-hidden="true">Estimated parameters of Phitest by clusters.</figcaption>
-</figure>
+
+<img src="https://github.com/Vivianstats/Phitest/raw/main/vignettes/Fig1.png" style="width:100.0%" alt="Estimated parameters of Phitest by clusters." />
 
