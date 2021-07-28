@@ -1,12 +1,12 @@
-`Phitest` currently supports two types of input: a UMI count matrix with
+`PhitestR` currently supports two types of input: a UMI count matrix with
 cluster labels, or a Seurat object with cluster information.
 
-### Run `Phitest` with a count matrix
+### Run `PhitestR` with a count matrix
 
-To demonstrate the usage of `Phitest` with a count matrix, we use an
+To demonstrate the usage of `PhitestR` with a count matrix, we use an
 example Cortex dataset which can be downloaded from this
 [link](https://rutgers.box.com/s/57cpndrph9h1cxyment4k2meg76y0lqx). To
-use `Phitest`, we need a count matrix (in this example, `object`) with
+use Phitest, we need a count matrix (in this example, `object`) with
 rows representing genes and columns representing cells. In addition, we
 also need a (character or numeric) vector of labels (in this case,
 `label`) specifying the assignments of the cells.
@@ -17,7 +17,7 @@ object = data$count
 label = data$labels
 ```
 
-Now, to run `Phitest`, we just need to specify the count matrix, cluster
+Now, to run Phitest, we just need to specify the count matrix, cluster
 labels, and the number of cores to be used in parallel computation. The
 result is a list containing two elements. The first element is a vector
 of values corresponding to the clusters in `label`.
@@ -34,9 +34,9 @@ to the clusters. The list names are the cluster labels, and each element
 is a matrix with rows representing genes and columns representing
 estimated parameters.
 
-### Run `Phitest` with a Seurat object
+### Run `PhitestR` with a Seurat object
 
-To demonstrate the usage of `Phitest` with a Seurat object, we use an
+To demonstrate the usage of `PhitestR` with a Seurat object, we use an
 example Cortex dataset which can be downloaded from this
 [link](https://rutgers.box.com/s/6keur2pxgi33tnfhh5a72jcykt8i1phi). This
 Cortex count matrix has been analyzed following Seurat’s
@@ -44,7 +44,7 @@ Cortex count matrix has been analyzed following Seurat’s
 Suppose we use Seurat to cluster the cells with a resolution of 0.1, we
 can check if the clustering is successful by checking the
 `seurat_clusters` entry in the object. This entry is required in order
-to use `Phitest`.
+to use the Phitest method.
 
 ``` r
 data = readRDS("Cortex2_Seurat.rds")
@@ -52,7 +52,7 @@ object = FindClusters(data, resolution = 0.1)
 table(object$seurat_clusters)
 ```
 
-Now, to run `Phitest`, we just need to specify the Seurat object and the
+Now, to run Phitest, we just need to specify the Seurat object and the
 number of cores to be used in parallel computation. The result is a list
 containing two elements. The first element is a vector of values
 corresponding to the clusters in `object$seurat_clusters`. For example,
