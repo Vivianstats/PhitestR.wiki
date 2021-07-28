@@ -89,5 +89,5 @@ ggplot(par, aes(x = dhat, y = dhat.c)) +
 ```
 
 
-<img src="https://github.com/Vivianstats/Phitest/raw/main/vignettes/Fig1.png" style="width:100.0%" alt="Estimated parameters of Phitest by clusters." />
+<img src="https://github.com/Vivianstats/Phitest/blob/master/vignettes/Fig1.png" style="width:100.0%"/>
 
