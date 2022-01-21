@@ -45,5 +45,5 @@ code below:
       ylab("Estimated frequency of zero count (common dispersion)")
 
 <figure>
-<img src="Fig1.png" style="width:100.0%" alt="Estimated parameters of Phitest by clusters." /><figcaption aria-hidden="true">Estimated parameters of Phitest by clusters.</figcaption>
+<img src="https://github.com/Vivianstats/PhitestR/blob/master/vignettes/Fig1.png" style="width:100.0%" alt="Estimated parameters of Phitest by clusters." /><figcaption aria-hidden="true">Estimated parameters of Phitest by clusters.</figcaption>
 </figure>
